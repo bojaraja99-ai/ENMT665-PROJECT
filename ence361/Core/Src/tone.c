@@ -9,7 +9,7 @@
 #include <math.h>
 
 /* Frequency range for buzzer */
-#define FREQ_MIN   1000
+#define FREQ_MIN   1500
 #define FREQ_MAX   20000
 
 /* Replace these with your measured joystick calibration values */
