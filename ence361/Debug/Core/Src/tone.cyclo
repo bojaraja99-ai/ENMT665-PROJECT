@@ -1,0 +1,3 @@
+../Core/Src/tone.c:22:6:tone_init	1
+../Core/Src/tone.c:27:7:Tone_ComputeDuty	3
+../Core/Src/tone.c:37:10:Tone_ComputeFrequency	3

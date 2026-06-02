@@ -1,0 +1,4 @@
+../Core/Src/buzzer.c:15:6:buzzer_init	1
+../Core/Src/buzzer.c:20:6:Buzzer_SetFrequency	2
+../Core/Src/buzzer.c:33:6:buzzer_SetVolume	1
+../Core/Src/buzzer.c:39:6:buzzer_task	1

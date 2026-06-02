@@ -1,0 +1,4 @@
+../Core/Src/joystick.c:15:6:joystick_init	8	static
+../Core/Src/joystick.c:18:6:joystick_task	8	static
+../Core/Src/joystick.c:25:10:joystick_get_x	8	static
+../Core/Src/joystick.c:26:10:joystick_get_y	8	static

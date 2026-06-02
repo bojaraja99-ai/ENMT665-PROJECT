@@ -1,0 +1,3 @@
+../Core/Src/app.c:16:6:app_init	8	static
+../Core/Src/app.c:25:6:app_task	8	static
+../Core/Src/app.c:32:6:HAL_ADC_ConvCpltCallback	16	static
